@@ -1,5 +1,9 @@
 <h1 align="center">Привет! Я Карлен, QA Engineer 👋</h1>
 
+<div align="center">
+  <img height="300" width="450" src="https://github.com/user-attachments/assets/b13a09a3-3e2d-42c5-8152-d12ce9d96930" alt="QA">
+</div>
+
 <p align="center">
   <b>Manual + Automation · API · Mobile · Load testing</b><br>
   Ереван, Армения · открыт к предложениям QA / QA Automation (remote)
