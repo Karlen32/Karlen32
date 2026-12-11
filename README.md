@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/karlen-arabadzhyan-0a3a18317/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://t.me/Arabadzhyan"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://t.me/IT_humor_and_news"><img src="https://img.shields.io/badge/IT--humor-1E90FF?style=for-the-badge&logo=telegram&logoColor=white" alt="IT-humor"></a>
 </p>
 
 ## Обо мне
