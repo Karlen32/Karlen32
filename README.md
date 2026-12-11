@@ -83,6 +83,14 @@ QA-инженер, 2+ года в ручном и автоматизирован
 | [Diplom_1](https://github.com/Karlen32/Diplom_1) · [2](https://github.com/Karlen32/Diplom_2) · [3](https://github.com/Karlen32/Diplom_3) | Дипломный проект: unit, API и UI-тесты | pytest, requests, Selenium, Allure |
 | [qa_python_selenoid_test](https://github.com/Karlen32/qa_python_selenoid_test) | Запуск UI-тестов в Selenoid | Selenium, Selenoid, Docker |
 
+**Ручное тестирование** (тест-планы, чек-листы, тест-кейсы, баг-репорты):
+[XR Place](https://github.com/Karlen32/-XR-Place) ·
+[ChatLMS](https://github.com/Karlen32/ChatLMS) ·
+[Яндекс Самокат](https://github.com/Karlen32/Samokat_Yandex) ·
+[Яндекс Маршруты](https://github.com/Karlen32/Yandex_Marshruty.) ·
+[Яндекс Прилавок, API](https://github.com/Karlen32/API_Prilavka_Yandex) ·
+[Яндекс Метро, mobile](https://github.com/Karlen32/Yandex_Metro)
+
 Код коммерческих проектов под NDA, здесь его нет.
 
 ---
