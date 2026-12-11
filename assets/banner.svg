@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="QA Engineer: Python, pytest, API, Mobile, Load testing">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .l { opacity: 0; animation: show .35s ease-out forwards; }
+    .l1 { animation-delay: .4s; } .l2 { animation-delay: 1.1s; } .l3 { animation-delay: 1.7s; }
+    .l4 { animation-delay: 2.3s; } .l5 { animation-delay: 2.9s; } .l6 { animation-delay: 3.5s; }
+    .l7 { animation-delay: 4.2s; } .l8 { animation-delay: 4.9s; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .scan { animation: scan 5s ease-in-out infinite; }
+    @keyframes show { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes scan { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-14px,10px); } }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="16" fill="url(#grid)" opacity=".55"/>
+
+  <!-- Terminal -->
+  <g transform="translate(40,40)">
+    <rect width="640" height="340" rx="12" fill="#010409" stroke="#30363d"/>
+    <path d="M12 0h616a12 12 0 0 1 12 12v24H0V12A12 12 0 0 1 12 0z" fill="#161b22"/>
+    <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+    <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+    <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+    <text x="320" y="23" text-anchor="middle" class="mono" font-size="13" fill="#8b949e">karlen@qa: ~/tests</text>
+
+    <g class="mono" font-size="16">
+      <text class="l l1" x="22" y="74"><tspan fill="#ffa116">$</tspan><tspan fill="#e6edf3"> pytest tests/ --alluredir=allure-results</tspan></text>
+      <text class="l l2" x="22" y="110" fill="#8b949e">tests/api/test_orders.py::test_create_order <tspan fill="#3fb950">PASSED</tspan></text>
+      <text class="l l3" x="22" y="140" fill="#8b949e">tests/api/test_auth.py::test_token_expired <tspan fill="#3fb950">PASSED</tspan></text>
+      <text class="l l4" x="22" y="170" fill="#8b949e">tests/ui/test_checkout.py::test_cart_total <tspan fill="#3fb950">PASSED</tspan></text>
+      <text class="l l5" x="22" y="200" fill="#8b949e">tests/mobile/test_android.py::test_push <tspan fill="#f85149">FAILED</tspan></text>
+      <text class="l l6" x="22" y="236"><tspan fill="#f85149">  bug</tspan><tspan fill="#e6edf3"> → found → reported → fixed </tspan><tspan fill="#3fb950">✓</tspan></text>
+      <text class="l l7" x="22" y="272"><tspan fill="#ffa116">$</tspan><tspan fill="#e6edf3"> k6 run load/smoke.js</tspan></text>
+      <text class="l l8" x="22" y="302" fill="#3fb950">✓ thresholds passed<tspan fill="#e6edf3" class="cursor"> ▌</tspan></text>
+    </g>
+  </g>
+
+  <!-- Title -->
+  <g transform="translate(730,0)">
+    <!-- magnifier with bug -->
+    <g transform="translate(310,60)">
+      <g class="scan">
+        <circle cx="50" cy="50" r="40" fill="#ffa116" fill-opacity=".12" stroke="#ffa116" stroke-width="9"/>
+        <line x1="80" y1="80" x2="112" y2="112" stroke="#ffa116" stroke-width="13" stroke-linecap="round"/>
+        <g fill="#ffa116" transform="translate(50,52)">
+          <ellipse rx="12" ry="15"/>
+          <circle cy="-17" r="7"/>
+          <g stroke="#ffa116" stroke-width="3" stroke-linecap="round">
+            <line x1="-12" y1="-6" x2="-22" y2="-12"/><line x1="12" y1="-6" x2="22" y2="-12"/>
+            <line x1="-12" y1="3" x2="-23" y2="3"/><line x1="12" y1="3" x2="23" y2="3"/>
+            <line x1="-11" y1="11" x2="-20" y2="19"/><line x1="11" y1="11" x2="20" y2="19"/>
+          </g>
+          <line y1="-10" y2="14" stroke="#010409" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+
+    <text x="0" y="118" class="sans" font-size="64" font-weight="800" fill="#e6edf3">QA</text>
+    <text x="0" y="180" class="sans" font-size="56" font-weight="800" fill="#ffa116">Engineer</text>
+    <text x="0" y="230" class="sans" font-size="22" fill="#8b949e">Manual + Automation</text>
+
+    <g class="mono" font-size="15">
+      <g transform="translate(0,262)">
+        <rect width="90" height="32" rx="16" fill="#1f6feb" fill-opacity=".15" stroke="#1f6feb" stroke-opacity=".6"/>
+        <text x="45" y="21" text-anchor="middle" fill="#79c0ff">Python</text>
+        <rect x="100" width="86" height="32" rx="16" fill="#1f6feb" fill-opacity=".15" stroke="#1f6feb" stroke-opacity=".6"/>
+        <text x="143" y="21" text-anchor="middle" fill="#79c0ff">pytest</text>
+        <rect x="196" width="60" height="32" rx="16" fill="#1f6feb" fill-opacity=".15" stroke="#1f6feb" stroke-opacity=".6"/>
+        <text x="226" y="21" text-anchor="middle" fill="#79c0ff">API</text>
+      </g>
+      <g transform="translate(0,304)">
+        <rect width="86" height="32" rx="16" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-opacity=".6"/>
+        <text x="43" y="21" text-anchor="middle" fill="#7ee787">Mobile</text>
+        <rect x="96" width="50" height="32" rx="16" fill="#a371f7" fill-opacity=".15" stroke="#a371f7" stroke-opacity=".6"/>
+        <text x="121" y="21" text-anchor="middle" fill="#d2a8ff">k6</text>
+        <rect x="156" width="140" height="32" rx="16" fill="#ffa116" fill-opacity=".12" stroke="#ffa116" stroke-opacity=".6"/>
+        <text x="226" y="21" text-anchor="middle" fill="#ffa116">Load testing</text>
+      </g>
+    </g>
+  </g>
+</svg>

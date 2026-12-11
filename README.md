@@ -1,7 +1,7 @@
 <h1 align="center">Привет! Я Карлен, QA Engineer 👋</h1>
 
 <div align="center">
-  <img height="300" width="450" src="https://github.com/user-attachments/assets/b13a09a3-3e2d-42c5-8152-d12ce9d96930" alt="QA">
+  <img src="assets/banner.svg" width="100%" alt="QA Engineer: Python, pytest, API, Mobile, Load testing">
 </div>
 
 <p align="center">
